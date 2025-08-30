@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Regras do Joogo</title>
+    </head>
+<body>
+    <header>        
+    <style>
+    .regras {
+        height: 100vh;
+        display: flex;
+        background-color: #D0D0D0;
+    }
+    .regras .contentBox {
+        width: 100%;
+        padding: 100px;
+        background-color: #C0C0C0;
+    }
+    .regras .imgBox {
+        width: 50%;
+        background: url(../images/Mole.png);  /*url da imagem*/
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .nextPage {
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 3;
+    }
+    .previousPage {
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 3;
+    }
+    .circulo {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background-color: #CCCCCC;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .arrow {
+        width: 14px;
+        height: 14px;
+        transform: rotate(-90deg);
+        display: inline-block;
+        margin: auto;
+                    
+    }
+    .regras {
+         flex-direction: left;
+    }
+    .regras .contentBox {
+        width: unset;
+    }
+        .regras .imgBox {
+        height: 100%;
+        background-position: right;
+     }
+    @media(max-width: 991px) {
+    .regras {
+        flex-direction: column;
+            }   
+        }   
+           
+    .regras .imgBox {
+        height: 100%;               
+        }
+        
+    .contentBox {
+        text-align: justify;
+        font-size: 30px;
+        }
+
+    .heading {
+        font-size: 80px;
+        text-align: justify;          
+        font-family: 'Bungee Spice', cursive;
+        color:rgb(195, 43, 226)
+          }
+   
+    </style>
+              <div class="previousPage">
+            <a href="index.html" class= "circulo">
+            <img src= "images/arrow-up.png" alt="seta para cima" class="arrow">
+            </a>
+        </div>        
+    </header>
+    <section class="regras">
+               <div class="contentBox">
+                <h2 class="heading">Regras do Jogo</h2>                          
+                <p class="text"></p>       
+               O jogo apresenta 6 toupeiras que saem de seus buracos.
+                </p>
+                <p> 
+                    Você deve bater nas toupeiras com um martelo à medida que elas aparecem. 
+                </p>
+                <p>
+                    Cada toupeira, que você acerta, vale 10 pontos.
+                </p>
+                <p class="text">
+                        Se você não acertar a toupeira ou não bater nela,  você perde 10 pontos.
+                </p>
+               </div>
+            <div class="imgBox"></div>
+            </section>
+            <footer>
+                <div class="nextPage">
+                    <a href="tabuleiro.html" class="circulo">
+                        <img src="images/arrow-down.png" alt= "seta para baixo" class= "arrow">
+                    </a>                                                  
+                   </div>
+    </footer>
+    </body>
+    </html>
